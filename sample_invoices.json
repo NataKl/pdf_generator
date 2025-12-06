@@ -1,0 +1,58 @@
+[
+    {
+        "invoice_number": "INV-001",
+        "client_number": "C001",
+        "client_name": "ООО Ромашка",
+        "product": "Тетрадь 12 л.",
+        "price": 15.5,
+        "quantity": 20
+    },
+    {
+        "invoice_number": "INV-001",
+        "client_number": "C001",
+        "client_name": "ООО Ромашка",
+        "product": "Ручка шариковая",
+        "price": 25.0,
+        "quantity": 15
+    },
+    {
+        "invoice_number": "INV-002",
+        "client_number": "C002",
+        "client_name": "ИП Иванов И.И.",
+        "product": "Альбом для рисования",
+        "price": 80.0,
+        "quantity": 10
+    },
+    {
+        "invoice_number": "INV-002",
+        "client_number": "C002",
+        "client_name": "ИП Иванов И.И.",
+        "product": "Линейка 30 см",
+        "price": 30.0,
+        "quantity": 12
+    },
+    {
+        "invoice_number": "INV-003",
+        "client_number": "C003",
+        "client_name": "АО \"Учкнига\"",
+        "product": "Карандаш простой",
+        "price": 10.0,
+        "quantity": 50
+    },
+    {
+        "invoice_number": "INV-003",
+        "client_number": "C003",
+        "client_name": "АО \"Учкнига\"",
+        "product": "Маркер текстовыделитель",
+        "price": 45.0,
+        "quantity": 18
+    },
+    {
+        "invoice_number": "INV-004",
+        "client_number": "C004",
+        "client_name": "ООО Школьник",
+        "product": "Пенал",
+        "price": 220.0,
+        "quantity": 8
+    }
+]
